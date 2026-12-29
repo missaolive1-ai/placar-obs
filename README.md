@@ -10,7 +10,7 @@
 <p align="center">
   <b>Placar e cronômetro grátis para transmissões no OBS Studio.</b><br>
   Você controla por um painel dentro do próprio OBS, ou pelo celular, e o placar aparece na live.<br>
-  84 esportes, sem site, sem mensalidade, sem internet.
+  99 esportes e games, sem site, sem mensalidade, sem internet.
 </p>
 
 <p align="center">
@@ -26,11 +26,13 @@
 
 - **Painel dentro do OBS** — o instalador cria o painel "Placar" e configura o OBS sozinho. Um botão coloca o placar na cena.
 - **Controle pelo celular** — abra o Placar Remoto no PC, leia o QR code e opere o placar de qualquer lugar da quadra (mesmo Wi-Fi; Windows).
-- **84 modalidades** — futebol, futsal, vôlei, basquete, handebol, tênis, beach tennis, lutas (MMA, boxe, jiu-jitsu, judô…), natação, atletismo, kart, skate, surf, ginástica, boliche, dardos, golfe, xadrez, truco e muito mais.
+- **99 modalidades** — futebol, futsal, vôlei, basquete, handebol, tênis, beach tennis, lutas (MMA, boxe, jiu-jitsu, judô…), natação, atletismo, kart, skate, surf, ginástica, boliche, dardos, golfe, xadrez, truco e muito mais.
 - **Regras de cada esporte** — tempos e períodos, acréscimos no futebol, sets automáticos com tie-break, tênis 15-30-40, rounds e punições nas lutas, posse de 24 s no basquete.
 - **Gol e cartão com nome e minuto** — escolha o jogador do elenco; o minuto vem do relógio (ex.: `45+2'`). Cartões saem da tela sozinhos em 20 s.
 - **Disputa de pênaltis** em bolinhas, que termina sozinha.
-- **Telas cheias** — intervalo, fim de jogo, escalações e próximo jogo.
+- **Games** — CS2, Valorant, Rainbow Six, LoL, Dota 2, Rocket League, EA FC e jogos de luta, com série MD1 a MD7 e placar de cada mapa. Free Fire, PUBG, Fortnite e Apex com abates, colocação por queda e classificação.
+- **CS2 automático (beta)** — rounds, mapa, lado, C4 plantada e fim do mapa vêm direto do jogo (Windows).
+- **Telas cheias** — intervalo, fim de jogo, escalações, próximo jogo e classificação do battle royale.
 - **Faixa de patrocinadores** — até 10 logos girando embaixo do placar.
 - **Provas e rankings** — classificação com largada, parciais e pódio (natação, atletismo, kart); notas de juízes com descarte (skate, surf, ginástica).
 - **Visual ajustável** — 3 estilos, posição, tamanho, cor, nomes, siglas, cores e escudos dos times, salvos em pastas.
@@ -45,6 +47,8 @@
 </p>
 
 ![Tela de fim de jogo](imagens/tela-fim-de-jogo.png)
+
+![Placares de games: CS2, jogo de luta e Free Fire](imagens/games.png)
 
 ## Como instalar (Windows)
 
@@ -72,6 +76,14 @@ Tudo que você faz no celular aparece no PC, e vice-versa. Pode minimizar o Plac
 
 <br clear="right">
 
+## CS2 com placar automático (beta)
+
+1. No PC: abra o **Placar Remoto** (Menu Iniciar → Placar OBS) e deixe aberto.
+2. No painel, escolha **CS2** e clique em **Configurar o CS2 deste PC**. Se o jogo estiver aberto, feche e abra de novo.
+3. Entre na partida e marque quem está de CT. No intervalo a troca de lado é automática.
+
+Usa o Game State Integration, recurso oficial do jogo que só informa o placar. Jogo em outro PC: no Placar Remoto, **CS2 → Salvar arquivo para outro PC**.
+
 ## Guia completo
 
 O guia vem junto na instalação: **Menu Iniciar → Placar OBS → Guia do Placar OBS**, ou o botão **?** no painel.
@@ -84,4 +96,4 @@ O Placar OBS é **gratuito**. Se ele ajuda nas suas transmissões, apoie com qua
 
 ---
 
-<sub>Placar OBS · Missão Live. Uso gratuito; veja [LICENCA.md](LICENCA.md). OBS Studio é um projeto independente; o Placar OBS não é afiliado ao OBS Project.</sub>
+<sub>Placar OBS · Missão Live. Uso gratuito; veja [LICENCA.md](LICENCA.md). OBS Studio é um projeto independente; o Placar OBS não é afiliado ao OBS Project nem às empresas dos jogos citados.</sub>
