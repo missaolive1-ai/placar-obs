@@ -26,6 +26,7 @@
 
 - **Painel dentro do OBS** — o instalador cria o painel "Placar" e configura o OBS sozinho. Um botão coloca o placar na cena.
 - **Controle pelo celular** — abra o Placar Remoto no PC, leia o QR code e opere o placar de qualquer lugar da quadra (mesmo Wi-Fi; Windows).
+- **Stream Deck** — cada comando tem um link para colar numa tecla: ponto, cartão, relógio, telas, desfazer e mais. Serve também para o Bitfocus Companion (Windows).
 - **99 modalidades** — futebol, futsal, vôlei, basquete, handebol, tênis, beach tennis, lutas (MMA, boxe, jiu-jitsu, judô…), natação, atletismo, kart, skate, surf, ginástica, boliche, dardos, golfe, xadrez, truco e muito mais.
 - **Regras de cada esporte** — tempos e períodos, acréscimos no futebol, sets automáticos com tie-break, tênis 15-30-40, rounds e punições nas lutas, posse de 24 s no basquete.
 - **Gol e cartão com nome e minuto** — escolha o jogador do elenco; o minuto vem do relógio (ex.: `45+2'`). Cartões saem da tela sozinhos em 20 s.
@@ -75,6 +76,14 @@ Baixe `PlacarOBS-Mac.zip` em **[Releases](../../releases/latest)** e siga o arqu
 Tudo que você faz no celular aparece no PC, e vice-versa. Pode minimizar o Placar Remoto (ele fica no ícone perto do relógio), mas não feche durante o jogo.
 
 <br clear="right">
+
+## Stream Deck
+
+1. No PC: abra o **Placar Remoto** (Menu Iniciar → Placar OBS) e deixe aberto.
+2. No painel, aba **Conexão → Stream Deck → Ver comandos e links**, clique em **Copiar link**.
+3. No Stream Deck, arraste a ação **Site (Website)**, cole o link e ligue a opção de segundo plano (**GET request in background**).
+
+O link tem um código próprio: não mostre na live.
 
 ## CS2 com placar automático (beta)
 
